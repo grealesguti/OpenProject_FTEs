@@ -1,0 +1,12 @@
+id,Type,Subject,Status,Start date,Finish date,Duration,Description
+137,Task,BTST Scan postprocessing,New,09/09/2025,09/22/2025,10,""
+142,Task,BTST Airex Modification,New,09/23/2025,10/27/2025,25,""
+136,Task,Beam Pre-Calibration -Z,New,09/23/2025,10/20/2025,20,""
+138,Milestone,Access to BTST,New,10/06/2025,10/06/2025,1,""
+140,Task,Beam Pre-Calibration +Z,New,10/21/2025,11/17/2025,20,""
+139,Task,BTST Rail Insertion -Z,New,10/21/2025,11/20/2025,23,""
+143,Task,BTST Airex Gluing -Z,New,11/21/2025,12/18/2025,20,""
+141,Task,BTST Rail Insertion +Z,New,11/21/2025,12/18/2025,20,""
+145,Task,Trial Insertion,New,12/19/2025,12/25/2025,5,""
+144,Task,BTST Airex Gluing +Z,New,12/19/2025,01/15/2026,20,""
+146,Phase,Christmas,New,12/22/2025,01/02/2026,10,""
